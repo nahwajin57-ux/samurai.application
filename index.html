@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>武士 | Samurai — Staff Application</title>
+  <meta name="description" content="武士 | Samurai professional staff recruitment portal." />
+  <link rel="icon" type="image/webp" href="assets/samurai-logo.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-noise"></div>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/samurai-logo.webp" alt="武士 | Samurai logo" />
+      <div><strong>武士 | Samurai</strong><span>Staff Recruitment Division</span></div>
+    </div>
+    <div class="status"><span class="dot"></span> Applications Open</div>
+  </header>
+
+  <main>
+    <section id="welcome" class="hero panel">
+      <div class="hero-copy">
+        <p class="eyebrow">OFFICIAL RECRUITMENT PORTAL</p>
+        <h1>Welcome to <span>武士 | Samurai</span></h1>
+        <p class="lead">This portal is reserved for applicants who are prepared to uphold discipline, fairness, confidentiality, and the standards expected of Samurai staff.</p>
+        <div class="warning-box">
+          <b>STRICT APPLICATION POLICY</b>
+          <p>Applications must be your own work. AI-generated answers, copied responses, fabricated experience, impersonation, answer-sharing, and deliberate deception are prohibited.</p>
+        </div>
+        <div class="actions">
+          <button class="primary" id="beginBtn">Begin Application</button>
+          <button class="secondary" id="rulesBtn">Read Strict Rules</button>
+        </div>
+      </div>
+      <div class="hero-logo"><img src="assets/samurai-logo.webp" alt="Samurai emblem" /></div>
+    </section>
+
+    <section id="rules" class="panel hidden">
+      <div class="section-head"><div><p class="eyebrow">BEFORE YOU APPLY</p><h2>Strict Samurai Rules</h2></div><span class="badge">MANDATORY</span></div>
+      <div class="rules-grid">
+        <article><b>01 — Original Work</b><p>Every answer must be written by you. Do not copy another applicant, staff member, website, template, or generated response.</p></article>
+        <article><b>02 — No AI Assistance</b><p>Do not use AI tools to generate, rewrite, expand, paraphrase, or answer application questions. Automated signals are reviewed by humans and are not treated as proof by themselves.</p></article>
+        <article><b>03 — No Fabrication</b><p>Do not invent staff history, leadership positions, moderation actions, skills, availability, or achievements.</p></article>
+        <article><b>04 — No Answer Sharing</b><p>Do not exchange screenshots, completed answers, question solutions, or private application guidance with other applicants.</p></article>
+        <article><b>05 — One Honest Submission</b><p>Submit carefully. Duplicate, fraudulent, coordinated, or intentionally misleading submissions may be escalated for staff review.</p></article>
+        <article><b>06 — Professional Conduct</b><p>Respect the recruitment team. Threats, harassment, pressure, manipulation, or attempts to influence reviewers can result in disqualification.</p></article>
+        <article><b>07 — Confidentiality</b><p>Do not publish private recruitment information, reviewer comments, webhook notifications, or internal staff discussions.</p></article>
+        <article><b>08 — Evidence Over Claims</b><p>When asked about incidents or moderation, explain your reasoning and evidence standards rather than relying on rank, popularity, or friendship.</p></article>
+        <article><b>09 — Responsible Authority</b><p>Applicants are expected to understand that staff authority exists to protect the community, not to win arguments, retaliate, or gain personal power.</p></article>
+        <article><b>10 — Review Is Final</b><p>Submitting an application means accepting the recruitment process, verification checks, and the decision of the authorized recruitment team.</p></article>
+      </div>
+      <label class="accept"><input type="checkbox" id="rulesAccept" /> I have read and agree to all strict Samurai recruitment rules.</label>
+      <button class="primary" id="continueBtn" disabled>Continue to Application</button>
+    </section>
+
+    <section id="application" class="panel hidden">
+      <div class="section-head"><div><p class="eyebrow">STAFF APPLICATION</p><h2>Samurai Recruitment Form</h2></div><span id="progressText">Step 1 of 4</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <form id="appForm">
+        <div class="step active" data-step="1">
+          <h3>Applicant Information</h3>
+          <p class="muted">Provide accurate information. False details may invalidate the submission.</p>
+          <label>Discord Username<input required name="discord" maxlength="100" placeholder="example" /></label>
+          <label>Age Range<select required name="age"><option value="">Select</option><option>Under 13</option><option>13–15</option><option>16–17</option><option>18+</option></select></label>
+          <label>Timezone / Region<input required name="timezone" maxlength="80" placeholder="PHT / Philippines" /></label>
+          <label>Availability<textarea required name="availability" maxlength="700" placeholder="Describe when you are normally available."></textarea></label>
+        </div>
+        <div class="step" data-step="2">
+          <h3>Experience & Judgment</h3>
+          <label>Describe your previous staff, moderation, leadership, or community experience. If none, say so honestly.<textarea required name="experience" maxlength="1800"></textarea></label>
+          <label>What is the difference between an Administrator and a Moderator?<textarea required name="admin_mod" maxlength="1400"></textarea></label>
+          <label>How would you investigate a conflict where both sides provide different stories?<textarea required name="conflict" maxlength="1800"></textarea></label>
+          <label>How do you decide whether a punishment is proportional?<textarea required name="punishment" maxlength="1600"></textarea></label>
+        </div>
+        <div class="step" data-step="3">
+          <h3>Integrity & Leadership</h3>
+          <label>What would you do if your friend broke a rule and expected you to protect them?<textarea required name="friend_rule" maxlength="1600"></textarea></label>
+          <label>What would you do if you suspected a senior staff member of abusing their authority?<textarea required name="staff_abuse" maxlength="1800"></textarea></label>
+          <label>How should staff handle disagreement with higher-ranking staff?<textarea required name="senior_disagreement" maxlength="1500"></textarea></label>
+          <label>Describe one weakness you have as a leader and how you would manage it.<textarea required name="weakness" maxlength="1400"></textarea></label>
+          <label>What does confidentiality mean to you in a staff environment?<textarea required name="confidentiality" maxlength="1400"></textarea></label>
+        </div>
+        <div class="step" data-step="4">
+          <h3>Final Assessment</h3>
+          <label>How would you respond to a public conflict while keeping the community calm?<textarea required name="public_conflict" maxlength="1600"></textarea></label>
+          <label>Tell us about a time you made a mistake and how you corrected it.<textarea required name="mistake" maxlength="1600"></textarea></label>
+          <label>What would you improve about the staff culture or community, and why?<textarea required name="improvement" maxlength="1600"></textarea></label>
+          <label>Why should Samurai trust you with staff authority?<textarea required name="motivation" maxlength="1800"></textarea></label>
+          <label>Emergency leadership: if senior staff are unavailable during a serious incident, what would you do first?<textarea required name="emergency" maxlength="1800"></textarea></label>
+          <label>Final confirmation<textarea required name="confirmation" maxlength="900" placeholder="Confirm that these answers are your own work and were not generated or rewritten by AI."></textarea></label>
+          <label class="accept"><input required type="checkbox" name="finalAgree" /> I confirm that my answers are truthful, original, and submitted in good faith.</label>
+        </div>
+        <div class="form-actions"><button type="button" class="secondary" id="backBtn">Back</button><button type="button" class="primary" id="nextBtn">Next</button></div>
+      </form>
+      <div id="result" class="result hidden"></div>
+    </section>
+  </main>
+
+  <footer>武士 | Samurai • Recruitment Division • Professional Staff Application</footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
